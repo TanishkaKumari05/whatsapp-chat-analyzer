@@ -1,81 +1,76 @@
-# WhatsApp Chat Analyzer
+# 💬 WhatsApp Chat Analyzer
 
-A Python project that analyzes exported WhatsApp conversations and turns chat activity into useful statistics and charts.
+A Python-based web application that analyzes exported WhatsApp conversations and transforms chat data into meaningful statistics and visual insights.
 
-## Features
-- Total messages, words, media placeholders and links
-- Participant-wise message counts
-- Monthly and hourly activity trends
-- Most active hour
-- Common-word and emoji frequency
-- NumPy-based statistical calculations
-- Matplotlib charts saved as PNG files
-- Supports multi-line messages in common WhatsApp text exports
+## 🚀 Features
 
-## Tech stack
-Python 3.10+, NumPy, Matplotlib, and Python standard library modules.
+- Upload WhatsApp exported chat files (.txt).
+- Calculate total messages and participant-wise message counts.
+- Identify the most active participants.
+- Analyze monthly and hourly messaging activity.
+- Identify the busiest hour of the day.
+- Discover frequently used words and emojis.
+- Generate interactive visualizations of messaging patterns.
+- Support multi-line messages in WhatsApp text exports.
 
-## Project structure
-```text
+## 🛠️ Tech Stack
+
+- **Python** – Core programming and data processing.
+- **NumPy** – Numerical and statistical calculations.
+- **Matplotlib** – Data visualization and chart generation.
+- **Streamlit** – Interactive web application interface.
+
+## 📂 Project Structure
+
 whatsapp-chat-analyzer/
-├── data/sample_chat.txt
-├── output/
+│
+├── app.py
 ├── analyzer.py
+├── generate_sample_data.py
 ├── requirements.txt
 ├── README.md
-└── .gitignore
-```
+├── .gitignore
+│
+├── data/
+│   └── sample_chat.txt
+│
+└── output/
+    └── Generated charts
 
-## Setup
-```bash
-python -m venv .venv
-```
-Windows:
-```bash
-.venv\Scripts\activate
-```
-macOS/Linux:
-```bash
-source .venv/bin/activate
-```
-Install:
-```bash
-pip install -r requirements.txt
-```
+## ⚙️ Installation and Setup
 
-## Run with sample data
-```bash
-python analyzer.py
-```
+1. Clone the repository:
 
-## Run with your own WhatsApp export
-1. Open a WhatsApp chat.
-2. Choose Export chat → Without media.
-3. Save the `.txt` file in the project folder.
-4. Run:
-```bash
-python analyzer.py "your_chat_export.txt"
-```
-Charts are saved in `output/`. Use `--output charts_folder` to choose another folder.
+   git clone https://github.com/TanishkaKumari05/whatsapp-chat-analyzer.git
 
-## Generated charts
-- `participant_activity.png`
-- `monthly_activity.png`
-- `hourly_activity.png`
-- `common_words.png`
+2. Navigate to the project folder:
 
-## Privacy
-The project runs locally and does not upload chat data. Never commit your personal chat export to GitHub. Use the included synthetic sample data, or anonymize data and obtain consent before sharing.
+   cd whatsapp-chat-analyzer
 
-## Limitations
-WhatsApp export formats vary by device, language and region. This parser supports common day/month and month/day date formats with 12-hour or 24-hour times. Other formats may require parser adjustments. Word filtering is a basic English stopword list; emoji extraction is a lightweight Unicode approach.
+3. Install dependencies:
 
-## Future improvements
-- Streamlit dashboard
-- Sentiment analysis
-- Weekday/hour heatmap
-- Participant-specific analysis
-- Automated parser tests
+   py -m pip install -r requirements.txt
 
-## Author
-Add your name and GitHub profile here.
+4. Run the Streamlit application:
+
+   py -m streamlit run app.py
+
+5. Open the local URL displayed in your terminal.
+
+## 📊 How to Use
+
+1. Open the WhatsApp Chat Analyzer application.
+2. Export a WhatsApp conversation as a .txt file.
+3. Upload the exported chat file.
+4. Explore the generated statistics and visualizations.
+5. Analyze participant activity, messaging trends, common words and emojis.
+
+## 🎯 Project Objective
+
+The objective of this project is to demonstrate how Python-based data processing and visualization techniques can extract meaningful insights from everyday WhatsApp conversations.
+
+## 👩‍💻 Author
+
+**Tanishka Kumari**
+
+GitHub: https://github.com/TanishkaKumari05
