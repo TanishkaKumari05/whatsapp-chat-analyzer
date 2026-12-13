@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+output/*
+!output/.gitkeep
+*.txt
+!data/sample_chat.txt
+.DS_Store
